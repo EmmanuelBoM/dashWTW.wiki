@@ -1,1 +1,13 @@
 By using this wiki, we will provide a defect log for the WTW Dashboard project (front end version).
+
+This log will be structured as it follows:
+* PROJECT_ID - WTWDash
+* DATE
+* DEFECT_ID
+* DEFECT_TYPE
+* INJECTION_PHASE
+* DELETION_PHASE
+* DELETION_TIME
+* DESCRIPTION
+
+This log will take place at every end of sprint, as we are working based on Scrum Agile Methodology. 
