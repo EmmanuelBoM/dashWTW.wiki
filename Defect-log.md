@@ -1,4 +1,4 @@
-By using this wiki, we will provide a defect log for the WTW Dashboard project (front end version).
+By using this wiki, we will provide a defect log for the WTW Dashboard project (front and back end versions).
 
 This log will be structured as it follows:
 * PROJECT_ID - WTWDash
